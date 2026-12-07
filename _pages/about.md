@@ -54,11 +54,11 @@ I am a senior student at [Huazhong University of Science and Technology (HUST)](
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/SkillTransfer.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Skill Transfer: Adapting Agent Skills from Strong to Weak Agents](https://github.com/Yifan-Lan/Skill-Transfer/blob/main/paper/SKill_Transfer_preprint.pdf)
+[Skill Transfer: Adapting Agent Skills from Strong to Weak Agents](https://arxiv.org/pdf/2611.18624)
 
 **Yifan Lan**, Hanyu Wang, Lu Lin, Jinghui Chen
 
-[**Paper**](https://github.com/Yifan-Lan/Skill-Transfer/blob/main/paper/SKill_Transfer_preprint.pdf) | [**Code**](https://github.com/Yifan-Lan/Skill-Transfer)
+[**Paper**](https://arxiv.org/pdf/2611.18624) | [**Code**](https://github.com/Yifan-Lan/Skill-Transfer)
 
 </div>
 </div>
